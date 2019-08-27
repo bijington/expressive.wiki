@@ -42,14 +42,14 @@ var result = expression.Evaluate(new Dictionary<string, object> { ["variable"] =
 ```
 
 #### Built-in Functions
-Expressive provides a standard set of functions (see Functions).
+Expressive provides a standard set of functions (see [Functions](https://github.com/bijington/expressive/wiki/Functions)).
 ```c#
 var expression = new Expression("sum(1,2,3,4)");
 var result = expression.Evaluate();
 ```
 
 #### Custom Functions
-Custom functions allow you to register your own set of funcitonality in order to extend the current set. There are 2 methods of registering a custom function:
+Custom functions allow you to register your own set of functionality in order to extend the current set. There are 2 methods of registering a custom function:
 
 * `IFunction` implementation.
 

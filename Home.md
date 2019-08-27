@@ -1,5 +1,3 @@
-# Expressive
-
 Expressive is a cross-platform expression parsing and evaluation framework. The cross-platform nature is achieved through compiling for `.NET Standard` so it will run on practically any platform.
 
 ## Design and Implementation

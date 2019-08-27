@@ -1,3 +1,5 @@
+Expressive comes with a comprehensive set of pre-defined functions. These are detailed below:
+
 #### Date
 
 | Function | AddDays |

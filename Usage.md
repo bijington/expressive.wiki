@@ -104,3 +104,15 @@ expression.EvaluateAsync((r) =>
     var result = r;
 });
 ```
+
+#### Values
+
+| Name                | Usage                   |
+| ------------------- | ----------------------- |
+| Variable            | [parametername]         |
+| String              | "abc", 'abc'            |
+| DateTime            | #2015/12/25#, #Today#, #Now#            |
+| Integer             | 123                     |
+| Boolean             | true, false             |
+| Floating point      | 123.456                 |
+| null                | null                    |

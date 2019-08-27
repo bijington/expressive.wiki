@@ -5,6 +5,9 @@ var result = expression.Evaluate();
 ```
 
 #### Custom options
+
+You can customise how expressions are evaluated through the use of `ExpressiveOptions`.
+
 ```c
 public enum ExpressiveOptions
 {

@@ -1,5 +1,3 @@
-## Usage Examples
-
 #### Simple Evaluation
 ```c
 var expression = new Expression("1+2");

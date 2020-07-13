@@ -30,4 +30,4 @@ Adds 2 days to the current date.
 
 `AddDays(#today#, -2)`
 
-Subtracts 2 days to the current date.
+Subtracts 2 days from the current date.

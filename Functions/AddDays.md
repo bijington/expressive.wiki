@@ -1,5 +1,3 @@
-# Add Days
-
 Returns the supplied date with the specified number of days added.
 
 `AddDays(date, numberOfDays)`

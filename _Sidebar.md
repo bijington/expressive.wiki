@@ -4,11 +4,11 @@
 
 #### Conversion
 
-- [[Date|DateFunction]]
+- [[Date|Date]]
 
 #### Date
 
-- [[AddDays|AddDaysFunction]]
+- [[AddDays|AddDays]]
 
 ### [[Operators|Operators]]
 

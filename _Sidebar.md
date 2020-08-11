@@ -56,10 +56,14 @@
 
 #### String
 
-- [[Mode|Mode]]
-- [[Mode|Mode]]
-- [[Mode|Mode]]
-- [[Mode|Mode]]
+- [[Contains|Contains]]
+- [[EndsWith|EndsWith]]
+- [[Length|Length]]
+- [[PadLeft|PadLeft]]
+- [[PadRight|PadRight]]
+- [[Regex|Regex]]
+- [[StartsWith|StartsWith]]
+- [[Substring|Substring]]
 
 ### [[Operators|Operators]]
 

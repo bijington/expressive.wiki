@@ -1,5 +1,9 @@
-[[Home|Home]]
+### [[Home|Home]]
 
-[[Functions|Functions]]
+### [[Functions|Functions]]
 
 - [[AddDays|AddDays]]
+
+### [[Operators|Operators]]
+
+### [[Usage|Usage]]

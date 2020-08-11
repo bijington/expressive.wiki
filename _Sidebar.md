@@ -2,7 +2,13 @@
 
 ### [[Functions|Functions]]
 
-- [[AddDays|AddDays]]
+#### Conversion
+
+- [[Date|DateFunction]]
+
+#### Date
+
+- [[AddDays|AddDaysFunction]]
 
 ### [[Operators|Operators]]
 

@@ -28,10 +28,10 @@ The format to use when converting the first parameter (expecting a `string`) to 
 
 ## Examples
 
-`AddDays(#today#, 2)`
+`Date("25/12/2020")`
 
-Adds 2 days to the current date.
+Converts the string to a `DateTime`.
 
-`AddDays(#today#, -2)`
+`Date("12/25/2020", "MM/dd/yyyy")`
 
-Subtracts 2 days from the current date.
+Converts the string to a `DateTime` using the supplied format.

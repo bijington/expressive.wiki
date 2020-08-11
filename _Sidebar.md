@@ -20,7 +20,6 @@
 - [[AddMonths|AddMonths]]
 - [[AddSeconds|AddSeconds]]
 - [[AddYears|AddYears]]
-
 - [[DayOf|DayOf]]
 - [[HourOf|HourOf]]
 - [[MillisecondOf|MillisecondOf]]
@@ -28,7 +27,6 @@
 - [[MonthOf|MonthOf]]
 - [[SecondOf|SecondOf]]
 - [[YearOf|YearOf]]
-
 - [[DaysBetween|DaysBetween]]
 - [[HoursBetween|HoursBetween]]
 - [[MillisecondsBetween|MillisecondsBetween]]

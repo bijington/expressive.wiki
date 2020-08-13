@@ -35,7 +35,7 @@
 
 #### Logical
 
-- [[In|If]]
+- [[If|If]]
 - [[In|In]]
 
 #### Mathematical

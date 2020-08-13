@@ -1,4 +1,4 @@
-Returns the supplied date with the specified number of years added.
+Returns the supplied date/time with the specified number of years added.
 
 `AddYears(date, numberOfYears)`
 
@@ -6,7 +6,7 @@ Returns the supplied date with the specified number of years added.
 
 ### `date`
 
-The date that will have the `numberOfYears` added.
+The date/time that will have the `numberOfYears` added.
 
 |   |   |
 | - | - |
@@ -26,8 +26,8 @@ The number of years to add to the `date`.
 
 `AddYears(#today#, 2)`
 
-Adds 2 years to the current date.
+Adds 2 years to the current date/time.
 
 `AddYears(#today#, -2)`
 
-Subtracts 2 years from the current date.
+Subtracts 2 years from the current date/time.

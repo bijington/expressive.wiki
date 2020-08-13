@@ -26,4 +26,4 @@ The ending date/time
 
 `MillisecondsBetween(#01/01/2020#, #25/12/2020#)`
 
-Returns a value of 31017600000.
+Returns the number of milliseconds between the two dates (31017600000).

@@ -1,4 +1,4 @@
-Returns the supplied date with the specified number of milliseconds added.
+Returns the supplied date/time with the specified number of milliseconds added.
 
 `AddMilliseconds(date, numberOfMilliseconds)`
 
@@ -6,7 +6,7 @@ Returns the supplied date with the specified number of milliseconds added.
 
 ### `date`
 
-The date that will have the `numberOfMilliseconds` added.
+The date/time that will have the `numberOfMilliseconds` added.
 
 |   |   |
 | - | - |

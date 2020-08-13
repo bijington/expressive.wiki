@@ -26,4 +26,4 @@ The ending date/time
 
 `DaysBetween(#01/01/2020#, #25/12/2020#)`
 
-Returns a value of 359.
+Returns the number of days between the two dates (359).

@@ -1,4 +1,4 @@
-Returns the supplied date with the specified number of days added.
+Returns the supplied date/time with the specified number of days added.
 
 `AddDays(date, numberOfDays)`
 
@@ -6,7 +6,7 @@ Returns the supplied date with the specified number of days added.
 
 ### `date`
 
-The date that will have the `numberOfDays` added.
+The date/time that will have the `numberOfDays` added.
 
 |   |   |
 | - | - |
@@ -26,8 +26,8 @@ The number of days to add to the `date`.
 
 `AddDays(#today#, 2)`
 
-Adds 2 days to the current date.
+Adds 2 days to the current date/time.
 
 `AddDays(#today#, -2)`
 
-Subtracts 2 days from the current date.
+Subtracts 2 days from the current date/time.

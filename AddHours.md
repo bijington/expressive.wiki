@@ -1,4 +1,4 @@
-Returns the supplied date with the specified number of hours added.
+Returns the supplied date/time with the specified number of hours added.
 
 `AddHours(date, numberOfHours)`
 

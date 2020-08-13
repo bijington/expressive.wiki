@@ -1,4 +1,4 @@
-Returns the supplied date with the specified number of seconds added.
+Returns the supplied date/time with the specified number of seconds added.
 
 `AddSeconds(date, numberOfSeconds)`
 
@@ -6,7 +6,7 @@ Returns the supplied date with the specified number of seconds added.
 
 ### `date`
 
-The date that will have the `numberOfSeconds ` added.
+The date/time that will have the `numberOfSeconds ` added.
 
 |   |   |
 | - | - |

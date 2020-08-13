@@ -26,4 +26,4 @@ The ending date/time
 
 `HoursBetween(#01/01/2020#, #25/12/2020#)`
 
-Returns a value of 8616.
+Returns the number of hours between the two dates (8616).

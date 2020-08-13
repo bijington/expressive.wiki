@@ -1,4 +1,4 @@
-Returns the supplied date with the specified number of minutes added.
+Returns the supplied date/time with the specified number of minutes added.
 
 `AddMinutes(date, numberOfMinutes)`
 
@@ -6,7 +6,7 @@ Returns the supplied date with the specified number of minutes added.
 
 ### `date`
 
-The date that will have the `numberOfMinutes` added.
+The date/time that will have the `numberOfMinutes` added.
 
 |   |   |
 | - | - |

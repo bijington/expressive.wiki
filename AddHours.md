@@ -6,7 +6,7 @@ Returns the supplied date/time with the specified number of hours added.
 
 ### `date`
 
-The date that will have the `numberOfHours` added.
+The date/time that will have the `numberOfHours` added.
 
 |   |   |
 | - | - |

@@ -1,10 +1,10 @@
 Converts and returns the parameter as a `Integer`.
 
-`Integer(convertToInteger)`
+`Integer(value)`
 
 ## Parameters
 
-### `convertToInteger`
+### `value`
 
 The object to convert to a `Integer`.
 

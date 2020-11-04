@@ -1,6 +1,6 @@
 Returns a boolean result indicating whether the supplied `text` parameter starts with the supplied `value`.
 
-`EndsWith(text, value)`
+`StartsWith(text, value)`
 
 ## Parameters
 
@@ -24,6 +24,6 @@ The `string` value to find **at the start**.
 
 ## Examples
 
-`EndsWith("reading between the lines", "the")`
+`StartsWith("reading between the lines", "the")`
 
 Returns `false` in this example because 'the' is not at the start.

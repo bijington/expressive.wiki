@@ -1,10 +1,10 @@
 Converts and returns the parameter as a `Double`.
 
-`Double(convertToDouble)`
+`Double(value)`
 
 ## Parameters
 
-### `convertToDouble`
+### `value`
 
 The object to convert to a `Double`.
 

@@ -1,10 +1,10 @@
 Converts and returns the parameter as a `Decimal`.
 
-`Decimal(convertToDecimal)`
+`Decimal(value)`
 
 ## Parameters
 
-### `convertToDecimal `
+### `value`
 
 The object to convert to a `Decimal `.
 

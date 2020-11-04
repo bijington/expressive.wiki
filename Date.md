@@ -1,14 +1,14 @@
 Converts and returns the parameter as a `DateTime`.
 
-`Date(convertToDate)`
+`Date(value)`
 
 or
 
-`Date(convertToDate, format)`
+`Date(value, format)`
 
 ## Parameters
 
-### `convertToDate `
+### `value`
 
 The object to convert to a `DateTime`.
 

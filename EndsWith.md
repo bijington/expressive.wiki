@@ -24,6 +24,6 @@ The `string` value to find **at the end**.
 
 ## Examples
 
-`Contains("reading between the lines", "the")`
+`EndsWith("reading between the lines", "the")`
 
 Returns `false` in this example because 'the' is not at the end.

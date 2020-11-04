@@ -17,4 +17,4 @@ The value to find the length of.
 
 `Length("reading between the lines")`
 
-Returns `25` in this example.
+Returns an `int` of value `25` in this example.

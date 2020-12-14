@@ -15,7 +15,7 @@ The `string` text containing the section to return.
 
 ### `startIndex`
 
-Th starting position of the text to return.
+The starting position of the text to return.
 
 |   |   |
 | - | - |

@@ -40,6 +40,28 @@
 
 #### Mathematical
 
+- [[Abs|Abs]]
+- [[Acos|Acos]]
+- [[Asin|Asin]]
+- [[Atan|Atan]]
+- [[Ceiling|Ceiling]]
+- [[Cos|Cos]]
+- [[Count|Count]]
+- [[Exp|Exp]]
+- [[Floor|Floor]]
+- [[IEEERemainder|IEEERemainder]]
+- [[Log10|Log10]]
+- [[Log|Log]]
+- [[Pow|Pow]]
+- [[Random|Random]]
+- [[Round|Round]]
+- [[Sign|Sign]]
+- [[Sin|Sin]]
+- [[Sqrt|Sqrt]]
+- [[Sum|Sum]]
+- [[Tan|Tan]]
+- [[Truncate|Truncate]]
+
 #### Relational
 
 - [[Max|Max]]

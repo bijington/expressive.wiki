@@ -35,4 +35,4 @@ The length from the starting position to return.
 
 `Substring("Read between the lines", 13, 3)`
 
-Returns `this` in this example.
+Returns `the` in this example.
